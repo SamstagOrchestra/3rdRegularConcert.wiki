@@ -2,6 +2,9 @@
 * 日程: 2019年1月26日
 * 場所: [武蔵市民文化小ホール](http://www.musashino-culture.or.jp/sisetu/bunka/2918.html) 429席
 * 時間: 13:30会場 14:00開演(予定)
+* 参加費
+  * 学生 10,000円
+  * 社会人 12,000円
 * [公式ホームページ](http://samstagorchestra.wixsite.com/samstag-orchestra)
 ## 曲目
 * 交響曲第4番『バーゼルの喜び』/ オネゲル
